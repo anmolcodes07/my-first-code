@@ -17,3 +17,5 @@ while (i <= 100) {
   console.log("anmol kumar pasi");
   i++;
 };
+let name2 = "Apna collage";
+console.log(name2);
